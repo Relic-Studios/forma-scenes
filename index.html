@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forma — Introducing Scenes</title>
+  <meta name="description" content="Combine multiple AI-generated elements into a single composed image. Place, layer, and arrange on a shared canvas.">
+  <link rel="preload" href="/fonts/clash-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/satoshi-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- Loading State -->
+  <div class="loader" id="loader">
+    <div class="loader-text">Forma</div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Fixed Splat Background -->
+  <div class="splat-bg" id="splat-container"></div>
+
+  <!-- Content Layer -->
+  <main class="content">
+
+    <!-- Hero -->
+    <section class="section hero" id="hero">
+      <div class="hero-content">
+        <img src="/forma-logo.webp" alt="Forma" class="hero-logo">
+        <h1 class="hero-title" data-split>Scenes</h1>
+        <p class="hero-subtitle">Compose. Layer. Refine.</p>
+        <p class="hero-description">A new way to bring multiple AI-generated elements<br>into a single, coherent image.</p>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Statement -->
+    <section class="section statement" id="statement">
+      <div class="statement-inner" data-reveal>
+        <p class="statement-text">Current AI image tools generate one thing at a time.<br>Scenes changes that.</p>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="section narrative" id="vision">
+      <div class="narrative-inner" data-reveal>
+        <p class="section-label">The Vision</p>
+        <h2 class="section-heading">Every element.<br>Every layer.<br>Total control.</h2>
+        <p class="section-body">Scenes gives you the creative freedom to compose with intention. Place, adjust, and refine each element independently — your composition evolves with you, not against you.</p>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="section stats" id="stats">
+      <div class="stats-inner">
+        <div class="stat" data-reveal>
+          <span class="stat-number">20</span>
+          <span class="stat-label">Elements per scene</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat" data-reveal>
+          <span class="stat-number">4K</span>
+          <span class="stat-label">Max render resolution</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat" data-reveal>
+          <span class="stat-number">&lt;2s</span>
+          <span class="stat-label">Per-element regeneration</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat" data-reveal>
+          <span class="stat-number">PSD</span>
+          <span class="stat-label">Layered export</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="section-divider"></div>
+
+    <!-- How It Works -->
+    <section class="section narrative" id="how-it-works">
+      <div class="narrative-inner" data-reveal>
+        <p class="section-label">Introducing Scenes</p>
+        <h2 class="section-heading">Build images<br>the way you think.</h2>
+        <p class="section-body">A spatial canvas where every element is independent. Generate, place, adjust, and relight — each piece lives on its own layer, but renders as one coherent image.</p>
+      </div>
+
+      <div class="features-row">
+        <div class="feature-panel" data-reveal>
+          <span class="feature-number">01</span>
+          <h3 class="feature-title">Place & Layer</h3>
+          <p class="feature-desc">Arrange multiple AI-generated elements on a shared canvas. Each element is independent — move, scale, and reorder freely.</p>
+        </div>
+
+        <div class="feature-panel" data-reveal>
+          <span class="feature-number">02</span>
+          <h3 class="feature-title">Unified Lighting</h3>
+          <p class="feature-desc">Adjust lighting and depth across the entire composition. Scenes renders coherent shadows and reflections automatically.</p>
+        </div>
+
+        <div class="feature-panel" data-reveal>
+          <span class="feature-number">03</span>
+          <h3 class="feature-title">Iterative Refinement</h3>
+          <p class="feature-desc">Regenerate any single element without losing the rest. Change a background, swap a subject — the composition holds.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Steps -->
+    <section class="section workflow" id="workflow">
+      <div class="workflow-inner">
+        <p class="section-label" data-reveal>Workflow</p>
+        <h2 class="section-heading" data-reveal style="text-align: center; margin-bottom: 4rem;">From prompt to production<br>in minutes, not hours.</h2>
+
+        <div class="workflow-steps">
+          <div class="workflow-step" data-reveal>
+            <div class="step-marker">
+              <span class="step-num">1</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Generate Elements</h3>
+              <p class="step-desc">Use text or image prompts to generate individual elements — characters, objects, backgrounds, lighting effects. Each is its own layer.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step" data-reveal>
+            <div class="step-marker">
+              <span class="step-num">2</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Compose on Canvas</h3>
+              <p class="step-desc">Drag elements onto the spatial canvas. Position, scale, rotate, and set depth order. The canvas understands 3D space — occlusion and perspective update in real-time.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step" data-reveal>
+            <div class="step-marker">
+              <span class="step-num">3</span>
+              <div class="step-line"></div>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Harmonize</h3>
+              <p class="step-desc">One click unifies lighting, color grading, and atmospheric effects across all elements. The result is a single, coherent image — not a collage.</p>
+            </div>
+          </div>
+
+          <div class="workflow-step" data-reveal>
+            <div class="step-marker">
+              <span class="step-num">4</span>
+            </div>
+            <div class="step-content">
+              <h3 class="step-title">Iterate & Export</h3>
+              <p class="step-desc">Swap any element, adjust any parameter, regenerate any layer. When it's right, export as a flattened image or layered PSD at up to 4K resolution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section video-section" id="video-section">
+      <div class="video-header" data-reveal>
+        <p class="section-label">Preview</p>
+        <h2 class="section-heading" style="text-align: center;">See Scenes in action.</h2>
+      </div>
+      <div class="video-wrapper">
+        <video id="hero-video" muted playsinline loop preload="metadata">
+          <source src="/video/forma-scenes.mp4" type="video/mp4">
+        </video>
+        <button class="video-play-btn" id="video-play-btn" aria-label="Play video">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="31" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+            <path d="M26 20L46 32L26 44V20Z" fill="rgba(255,255,255,0.8)"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Capabilities Grid -->
+    <section class="section capabilities" id="capabilities">
+      <div class="capabilities-inner">
+        <p class="section-label" data-reveal>Capabilities</p>
+        <h2 class="section-heading" data-reveal style="text-align: center; margin-bottom: 3rem;">Built for professionals<br>who demand precision.</h2>
+        <div class="cap-grid">
+          <div class="cap-card" data-reveal>
+            <span class="cap-icon">◇</span>
+            <h3 class="cap-title">Multi-Element Canvas</h3>
+            <p class="cap-desc">Place up to 20 AI-generated elements in a single composition. Each maintains its own generation parameters and can be independently modified.</p>
+          </div>
+          <div class="cap-card" data-reveal>
+            <span class="cap-icon">◈</span>
+            <h3 class="cap-title">Depth-Aware Compositing</h3>
+            <p class="cap-desc">Scenes infers spatial depth from each element and renders accurate occlusion, shadows, and atmospheric perspective — automatically.</p>
+          </div>
+          <div class="cap-card" data-reveal>
+            <span class="cap-icon">⬡</span>
+            <h3 class="cap-title">Per-Element Control</h3>
+            <p class="cap-desc">Regenerate, relight, or restyle any element independently. The rest of your composition remains untouched. Non-destructive by default.</p>
+          </div>
+          <div class="cap-card" data-reveal>
+            <span class="cap-icon">▣</span>
+            <h3 class="cap-title">Export Anywhere</h3>
+            <p class="cap-desc">Render at up to 4K. Export layered PSD files for post-production or flattened images ready for production pipelines and print.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pull Quote -->
+    <section class="section pullquote" id="pullquote">
+      <div class="pullquote-inner" data-reveal>
+        <blockquote class="quote-text">"The gap between what you imagine and what AI can produce has always been composition. Scenes closes that gap."</blockquote>
+        <p class="quote-attribution">— Forma Design Team</p>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="section-divider"></div>
+
+    <!-- CTA -->
+    <section class="section cta" id="cta">
+      <div class="cta-inner">
+        <h2 class="cta-heading" data-reveal>Be the first to<br>build with Scenes.</h2>
+        <p class="cta-body" data-reveal>Join the waitlist for early access. Limited spots for the private beta.</p>
+        <form class="cta-form" data-reveal onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" class="cta-input" aria-label="Email address">
+          <button type="submit" class="cta-button">Get Early Access</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <p class="footer-brand">Forma</p>
+        <p class="footer-copy">&copy; 2026 Forma. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
